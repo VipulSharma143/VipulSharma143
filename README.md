@@ -1,131 +1,197 @@
 <div align="center">
 
-# Vipul Sharma
+<img src="./assets/hero-banner.svg" alt="Vipul Sharma — Systems, Full-Stack & Cross-Platform Software Engineer" width="100%" />
 
-**Systems, Full-Stack & Cross-Platform Software Engineer**
-
-Engineering everything from enterprise `.NET` platforms and `React Native` apps to `C++` / `x86-64 Assembly` native engines.
-
-<br />
-
-<p>
-  <img src="https://img.shields.io/badge/Open_to_Opportunities-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Opportunities" />
-  <img src="https://img.shields.io/badge/2%2B_Years_Experience-18181B?style=for-the-badge" alt="2+ Years Experience" />
-  <img src="https://img.shields.io/badge/India_(UTC%2B5%3A30)-18181B?style=for-the-badge" alt="India UTC+5:30" />
-</p>
+<br /><br />
 
 <p>
   <a href="https://vipul-portfolio-blgs.onrender.com/">
-    <img src="https://img.shields.io/badge/Portfolio-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/vipul-sharma/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:vipulxharma@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/VipulSharma143">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+</p>
+
+<p>
+  <a href="#overview">Overview</a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Featured Projects</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#engineering-focus">Engineering Focus</a> &nbsp;·&nbsp;
+  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#lets-connect">Connect</a>
 </p>
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
-## About Me
+## Overview
 
-I build resilient, performance-critical software across the full stack — from **enterprise ERP/CRM backends** and **multi-platform web & mobile apps** to **low-level OS telemetry and native SIMD engines**.
+| Dimension | Profile |
+| :--- | :--- |
+| **Role &amp; Experience** | **Software Engineer (2+ Years)** · Systems, Full-Stack &amp; Cross-Platform Engineering · India (`UTC+5:30`) |
+| **Currently Building** | Cross-platform desktop tooling, offline-first mobile software, and high-throughput native `C++` / `x86-64 NASM` pipelines |
+| **Core Strengths** | Clean architecture, direct OS/hardware integration, relational &amp; document data modeling, and end-to-end delivery from UI to automated CI/CD packaging |
+| **Engineering Approach** | Measured performance via benchmarks, strict modular boundaries across native/managed/UI layers, and zero-fluff production tooling |
 
-- **Currently building:** Cross-platform desktop tooling, offline-first mobile software, and high-throughput native `C++` / `x86-64 NASM` pipelines.
-- **Core strengths:** Clean architecture, direct OS/hardware integration, relational & document data modeling, and end-to-end delivery from UI to automated CI/CD packaging.
-
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## Featured Projects
 
-| Project | Domain | Core Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| **[System Info](https://github.com/VipulSharma143/System-Info)** | Desktop Telemetry & Analytics | `.NET 10` · `React 19` · `Tauri 2` · `Rust` · `C++17` · `x86-64 ASM` | 6-language cross-platform system monitor with AVX2/SSE2 SIMD analytics (`30+ GB/s`) |
-| **[Avora (Trackify)](https://github.com/VipulSharma143/Trackify)** | Offline-First Finance & Productivity | `React Native` · `TypeScript` · `Vite` · `ASP.NET Core` · `MongoDB` | Private local-first expense, budget, habit & task workspace with biometric lock & OTA updates |
-| **[SORTED & FunkShot](https://github.com/VipulSharma143/Game-Engine)** | Raycasting Game Engine & FPS | `C++20` · `x86-64 ASM` · `SDL3` · `CMake` · `Inno Setup` | Custom raycasting engine with live in-world level editor, SIMD fog kernels & native installers |
+> Production-engineered systems spanning hardware telemetry, offline-first mobile productivity, and custom raycasting engine architecture.
+
+| Project | Domain | Primary Stack | Latest Release | Links |
+| :--- | :--- | :--- | :---: | :--- |
+| **[System Info](https://github.com/VipulSharma143/System-Info)** | Cross-Platform Hardware Monitor | `.NET 10` · `React 19` · `Tauri 2` · `C++17` · `x86-64 ASM` | <a href="https://github.com/VipulSharma143/System-Info/releases"><img src="https://img.shields.io/github/v/release/VipulSharma143/System-Info?style=flat-square&label=&color=10B981" alt="System Info Release" /></a> | [Repo](https://github.com/VipulSharma143/System-Info) · [Releases](https://github.com/VipulSharma143/System-Info/releases) |
+| **[Avora (`Trackify`)](https://github.com/VipulSharma143/Trackify)** | Offline-First Finance &amp; Life OS | `React Native` · `TypeScript` · `ASP.NET Core` · `MongoDB` | <a href="https://github.com/VipulSharma143/Trackify/releases"><img src="https://img.shields.io/github/v/release/VipulSharma143/Trackify?style=flat-square&label=&color=10B981" alt="Trackify Release" /></a> | [Repo](https://github.com/VipulSharma143/Trackify) · [Releases](https://github.com/VipulSharma143/Trackify/releases) |
+| **[SORTED &amp; FunkShot](https://github.com/VipulSharma143/Game-Engine)** | Raycasting Engine &amp; Retro FPS | `C++20` · `x86-64 ASM` · `SDL3` · `CMake` | <a href="https://github.com/VipulSharma143/Game-Engine/releases"><img src="https://img.shields.io/github/v/release/VipulSharma143/Game-Engine?style=flat-square&label=&color=10B981" alt="Game-Engine Release" /></a> | [Repo](https://github.com/VipulSharma143/Game-Engine) · [Releases](https://github.com/VipulSharma143/Game-Engine/releases) |
 
 ---
 
-### 1. [System Info](https://github.com/VipulSharma143/System-Info) — Cross-Platform Hardware Monitor & SIMD Analytics
-
-> A native Windows & Linux desktop telemetry suite built across six languages with zero database or cloud dependencies.
+### 1. [System Info](https://github.com/VipulSharma143/System-Info) — Hardware Telemetry & SIMD Analytics Suite
 
 <p>
+  <a href="https://github.com/VipulSharma143/System-Info/releases">
+    <img src="https://img.shields.io/github/v/release/VipulSharma143/System-Info?style=flat-square&label=Release&color=10B981" alt="System Info Release" />
+  </a>
+  <img src="https://img.shields.io/badge/Platforms-Windows_%26_Linux-18181B?style=flat-square" alt="Windows and Linux" />
+  <img src="https://img.shields.io/badge/License-MIT-3B82F6?style=flat-square" alt="MIT License" />
   <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
   <img src="https://img.shields.io/badge/Tauri_2_%2F_Rust-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri 2 / Rust" />
   <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17" />
   <img src="https://img.shields.io/badge/x86--64_NASM-18181B?style=flat-square" alt="x86-64 NASM" />
 </p>
 
-- **Direct OS & Kernel Telemetry:** Polls live CPU, RAM, disk, network, processes, battery (`IOCTL_BATTERY_QUERY_*`), multi-adapter GPUs (`DXGI`, `WMI`, `NVML`, `DRM/sysfs`, `LibreHardwareMonitor`), and hardware sensors.
-- **Native SIMD Analytics Pipeline:** Dispatches runtime-verified `AVX2` and `SSE2` `x86-64` Assembly kernels via `CPUID`/`XGETBV` (`30.63 GB/s` peak on L1 data) to parse and aggregate append-only JSON Lines history without C# heap churn.
-- **Native Desktop Shell & UI:** Supervised `.NET 10` Minimal API lifecycle inside a `Tauri 2` Rust shell (Win32 Job Objects & Linux PID guards), paired with a Bento UI, 6 curated themes, and automated NSIS / AppImage / `.deb` releases.
+> Native Windows &amp; Linux desktop telemetry suite built across **six languages** with live hardware probes, historical bottleneck analysis, and zero database or cloud dependency.
+
+| Component | Engineering Implementation |
+| :--- | :--- |
+| **OS &amp; Kernel Telemetry** | Polls CPU, RAM, disk, network, processes, battery (`IOCTL_BATTERY_QUERY_*`), multi-adapter GPUs (`DXGI`, `WMI`, `NVML`, `DRM/sysfs`, `LibreHardwareMonitor`), and hardware sensors |
+| **SIMD Analytics Pipeline** | Dispatches runtime-verified `AVX2` and `SSE2` `x86-64` NASM kernels via `CPUID`/`XGETBV` (`30.63 GB/s` L1 peak) over append-only JSON Lines snapshots with zero C# heap churn |
+| **Desktop Shell &amp; UI** | Supervises the `.NET 10` Minimal API inside a `Tauri 2` Rust shell (Win32 Job Objects &amp; Linux PID guards) with a Bento UI, 6 curated themes, and automated NSIS / AppImage / `.deb` releases |
+
+<details>
+<summary><strong>Architecture &amp; Native SIMD Benchmarks</strong></summary>
+
+<br />
+
+| Layer / Benchmark | Details |
+| :--- | :--- |
+| **6-Layer Architecture** | `React 19 + Tailwind CSS 4` → `Tauri 2 / Rust Supervisor` → `.NET 10 Minimal API` → `C++17 extern "C"` → `x86-64 NASM SIMD` → `OS / Hardware & JSONL` |
+| **`s_stats` (4,096 elems, L1)** | `7.65 GB/s` (C++) → `15.19 GB/s` (SSE2) → **`31.16 GB/s` (AVX2 · `4.07×`)** |
+| **`s_valid` (4,096 elems, L1)** | `7.73 GB/s` (C++) → `15.18 GB/s` (SSE2) → **`30.63 GB/s` (AVX2 · `3.96×`)** |
+| **Automated Test Suites** | `CTest` (C++/NASM self-tests), `SystemMonitor.Tests` (C# analytics &amp; native wrappers), `Cargo test` (Rust supervisor), and `139` frontend tests across `43` suites |
+
+</details>
 
 ---
 
 ### 2. [Avora (`Trackify`)](https://github.com/VipulSharma143/Trackify) — Private Personal Finance & Daily Workspace
 
-> An offline-first personal finance and life organizer that unifies money tracking, habits, tasks, notes, and goals on-device.
-
 <p>
+  <a href="https://github.com/VipulSharma143/Trackify/releases">
+    <img src="https://img.shields.io/github/v/release/VipulSharma143/Trackify?style=flat-square&label=Release&color=10B981" alt="Avora Release" />
+  </a>
+  <img src="https://img.shields.io/badge/Platforms-Android_%26_Web-18181B?style=flat-square" alt="Android and Web" />
+  <img src="https://img.shields.io/badge/Architecture-Offline--First-3B82F6?style=flat-square" alt="Offline-First" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
 </p>
 
-- **Unified Finance & Life Engine:** Manages multi-currency transactions, recurring rules, weekly/monthly budgets, tasks, habit streaks, pinned `#tag` notes, goals, and global search from a single atomic on-device store.
-- **Privacy & Security by Design:** Works 100% offline with zero required accounts, PIN / biometric app lock, recoverable trash, and lossless JSON / CSV backup & restore.
-- **OTA Delivery & Cloud Sync Preview:** Ships an in-app GitHub Releases updater supporting hot JS bundle reloads and APK upgrades, alongside an `ASP.NET Core` + `MongoDB` / Firebase OAuth sync backend.
+> Offline-first personal finance and daily productivity workspace uniting expense tracking, budgets, habits, tasks, notes, and goals directly on-device.
+
+| Component | Engineering Implementation |
+| :--- | :--- |
+| **Finance &amp; Life Engine** | Tracks multi-currency transactions, recurring rules, weekly/monthly budgets, tasks, habit streaks, pinned `#tag` notes, goals, and global search from one atomic local store |
+| **Privacy &amp; Data Safety** | Operates 100% offline with zero mandatory accounts, numeric PIN or biometric device lock, recoverable trash, and lossless JSON / CSV backup &amp; restore |
+| **OTA &amp; Cloud Sync** | Ships an in-app GitHub Releases updater supporting hot JS bundle reloads (`ota-manifest.json`) and APK upgrades, paired with an `ASP.NET Core` + `MongoDB` / Firebase OAuth sync backend |
+
+<details>
+<summary><strong>Architecture &amp; Delivery Pipeline</strong></summary>
+
+<br />
+
+| Module | Details |
+| :--- | :--- |
+| **Client Targets** | React Native `0.88` mobile app (`Android` / `iOS`) alongside a `Vite` + `react-native-web` browser preview sharing identical TypeScript domain &amp; storage contracts |
+| **OTA Mechanism** | Manifest-verified JavaScript bundle updates (`index.android.bundle`) with automatic fallback to native APK releases when native runtime versions increment |
+| **Sync Backend** | `ASP.NET Core` API verifying RS256 Firebase Google Sign-In tokens and persisting per-user encrypted/isolated backups in `MongoDB` |
+
+</details>
 
 ---
 
-### 3. [SORTED & FunkShot (`Game-Engine`)](https://github.com/VipulSharma143/Game-Engine) — C++20 & Assembly Raycasting Engine
-
-> A custom raycasting game engine (**SORTED**) with an interactive in-world level editor, powering a playable retro FPS (**FunkShot**).
+### 3. [SORTED &amp; FunkShot (`Game-Engine`)](https://github.com/VipulSharma143/Game-Engine) — C++20 & Assembly Raycasting Engine
 
 <p>
+  <a href="https://github.com/VipulSharma143/Game-Engine/releases">
+    <img src="https://img.shields.io/github/v/release/VipulSharma143/Game-Engine?style=flat-square&label=Release&color=10B981" alt="Game-Engine Release" />
+  </a>
+  <img src="https://img.shields.io/badge/Platforms-Windows_%26_Linux-18181B?style=flat-square" alt="Windows and Linux" />
+  <img src="https://img.shields.io/badge/Build-CMake_%2B_CTest-3B82F6?style=flat-square" alt="CMake and CTest" />
   <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20" />
   <img src="https://img.shields.io/badge/x86--64_NASM-18181B?style=flat-square" alt="x86-64 NASM" />
-  <img src="https://img.shields.io/badge/SDL3-1E40AF?style=flat-square" alt="SDL3" />
+  <img src="https://img.shields.io/badge/SDL3-1E40AF?style=flat-square&logo=sdl&logoColor=white" alt="SDL3" />
   <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 </p>
 
-- **Dual-ABI Assembly Acceleration:** Implements `SSE2` and `AVX2` fog and rendering routines in `x86-64` NASM across both Windows x64 and Linux System V calling conventions, with runtime dispatch and C++20 fallbacks.
-- **Live In-World Level Editor (`SORTED Viewer`):** Toggle edit mode (`F2`) directly inside the 3D scene to place, move, swap, and atomically save walls, doors, enemies, pickups, and player spawns with real-time minimap updates.
-- **Zero-Asset Pipeline & Packaging:** Generates textures and pixel-art enemies procedurally in code, supports deterministic headless ASCII/PPM rendering for CI verification (`CTest`), and builds standalone `Inno Setup` (`.exe`) and `.deb` installers.
+> Two products shipping from one codebase: **SORTED**, a custom `C++20` &amp; `x86-64 NASM` raycasting engine with a live level editor, and **FunkShot**, a playable retro FPS.
 
----
+| Component | Engineering Implementation |
+| :--- | :--- |
+| **Dual-ABI Assembly** | Implements `AVX2` and `SSE2` fog/rendering routines in `x86-64` NASM across both Windows x64 and Linux System V calling conventions with runtime dispatch and C++20 fallbacks |
+| **Live In-World Editor** | Toggle edit mode (`F2`) inside **SORTED Viewer** to insert, move, swap, and atomically save walls, doors, enemies, pickups, and player spawns with instant minimap updates |
+| **Zero-Asset Packaging** | Generates textures and pixel-art enemies procedurally in code, runs deterministic headless ASCII/PPM rendering for `CTest`, and builds `Inno Setup` (`.exe`) and `.deb` installers |
+
+<details>
+<summary><strong>Engine SDK &amp; Verification Details</strong></summary>
+
+<br />
+
+| Module | Details |
+| :--- | :--- |
+| **SDK Boundary** | `engine/`, `include/engine/`, `asm/x86_64/`, and `viewer/` form the standalone **SORTED** engine SDK; `game/` and `assets/` build **FunkShot** strictly on top of the engine API |
+| **Verification &amp; CI** | Unit, platform, assembly, and integration suites via `CTest`, `ASan`/`UBSan` sanitizer builds, `ge-bench` microbenchmarks, and an SDK smoke test (`examples/hello-sorted/`) |
+
+</details>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## Tech Stack
 
 <table>
   <tr>
-    <td width="180"><strong>Systems & Native</strong></td>
+    <td width="190"><strong>Systems &amp; Native</strong></td>
     <td>
       <img src="https://img.shields.io/badge/C%2B%2B17%2F20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
       <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-      <img src="https://img.shields.io/badge/Tauri_2-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri" />
+      <img src="https://img.shields.io/badge/Tauri_2-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri 2" />
       <img src="https://img.shields.io/badge/x86--64_NASM-18181B?style=flat-square" alt="x86-64 NASM" />
       <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
-      <img src="https://img.shields.io/badge/SDL3-1E40AF?style=flat-square" alt="SDL3" />
+      <img src="https://img.shields.io/badge/SDL3-1E40AF?style=flat-square&logo=sdl&logoColor=white" alt="SDL3" />
     </td>
   </tr>
   <tr>
-    <td><strong>Backend & APIs</strong></td>
+    <td><strong>Backend &amp; APIs</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+      <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
       <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
       <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -133,9 +199,9 @@ I build resilient, performance-critical software across the full stack — from 
     </td>
   </tr>
   <tr>
-    <td><strong>Frontend & Mobile</strong></td>
+    <td><strong>Frontend &amp; Mobile</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
       <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
       <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -144,7 +210,7 @@ I build resilient, performance-critical software across the full stack — from 
     </td>
   </tr>
   <tr>
-    <td><strong>Data & Storage</strong></td>
+    <td><strong>Data &amp; Persistence</strong></td>
     <td>
       <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -153,7 +219,7 @@ I build resilient, performance-critical software across the full stack — from 
     </td>
   </tr>
   <tr>
-    <td><strong>DevOps & Tooling</strong></td>
+    <td><strong>DevOps &amp; Tooling</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
@@ -164,16 +230,38 @@ I build resilient, performance-critical software across the full stack — from 
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
-## Core Engineering Focus
+## Engineering Focus
 
-- **Enterprise ERP & CRM Platforms** — Designing modular business workflows, role-based access control, token validation, audit logging, and scalable relational schemas.
-- **Native & Systems Engineering** — Building cross-platform C++/Rust/Assembly components, hardware/OS interfaces, SIMD-accelerated numeric kernels, and zero-dependency local-first storage.
-- **Multi-Platform Client Applications** — Shipping responsive web dashboards (`React`, `Angular`), desktop apps (`Tauri`), and offline-first mobile apps (`React Native`) with cohesive design systems.
-- **Automated Testing & Release Pipelines** — Verifying native, managed, and UI layers with `CTest`, `xUnit`/custom runners, `Jest`, `Cargo test`, and automated GitHub Releases.
+| Pillar | Architecture &amp; Delivery | Core Technologies |
+| :--- | :--- | :--- |
+| **01 · Systems, Native &amp; SIMD** | Cross-platform native modules with `extern "C"` / P/Invoke boundaries, runtime `CPUID` dispatch (`AVX2` / `SSE2`), and direct Windows (`WMI`/`IOCTL`/`DXGI`) &amp; Linux (`/proc`/`/sys`/`DRM`) interfaces | `C++17/20` · `x86-64 NASM` · `Rust` · `CMake` |
+| **02 · Enterprise APIs &amp; Data** | Modular CRM, ERP, and telemetry REST services with relational &amp; document modeling, indexing, RBAC, token verification, and audit logging | `.NET 10` · `ASP.NET Core` · `Node.js` · `SQL Server` · `PostgreSQL` · `MongoDB` |
+| **03 · Cross-Platform Client Apps** | Responsive web dashboards, supervised native desktop shells, and offline-first mobile apps with atomic persistence, biometric locks, and OTA updates | `React 19` · `React Native` · `Angular` · `TypeScript` · `Tauri 2` |
+| **04 · Testing &amp; Release CI/CD** | Multi-layer verification (`CTest`, `Cargo test`, `Jest`, C# suites) gating automated cross-platform installers for Windows, Linux, and Android | `GitHub Actions` · `Docker` · `NSIS` · `Inno Setup` · `AppImage` · `.deb` |
 
----
+<details>
+<summary><strong>Full-Stack Engineering Spectrum (Bare Metal → Client UI)</strong></summary>
+
+<br />
+
+```mermaid
+flowchart LR
+    HW["Hardware & OS<br/>WMI · IOCTL · DXGI · sysfs"] --> ASM["Native & SIMD<br/>C++17/20 · x86-64 NASM · Rust"]
+    ASM --> API["Service & Domain Layer<br/>.NET 10 · ASP.NET Core · Node.js"]
+    API --> DATA["Storage & Persistence<br/>SQL Server · PostgreSQL · MongoDB · JSONL"]
+    API --> UI["Client Surfaces<br/>React 19 · React Native · Angular · Tauri 2 · SDL3"]
+    UI --> CI["Automated Delivery<br/>GitHub Actions · NSIS · Inno · AppImage · .deb · APK"]
+```
+
+</details>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## GitHub Activity
 
@@ -184,15 +272,19 @@ I build resilient, performance-critical software across the full stack — from 
   />
 </div>
 
----
+<br />
 
 > *"An idiot admires complexity, a genius admires simplicity."*
 
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
 <div align="center">
 
-### Let's Connect
+## Let's Connect
 
-Open to engineering roles, systems architecture discussions, and open-source collaboration.
+Open to software engineering roles, systems architecture discussions, and open-source collaboration.
 
 <p>
   <a href="mailto:vipulxharma@gmail.com">
@@ -206,6 +298,6 @@ Open to engineering roles, systems architecture discussions, and open-source col
   </a>
 </p>
 
-<sub>Vipul Sharma · Engineered for clarity & reliability · 2026</sub>
+<sub>Vipul Sharma · Engineered for clarity &amp; reliability · 2026</sub>
 
 </div>

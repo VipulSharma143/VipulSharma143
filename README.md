@@ -56,6 +56,7 @@
 | **[System Info](https://github.com/VipulSharma143/System-Info)** | Cross-Platform Hardware Monitor | `.NET 10` · `React 19` · `Tauri 2` · `C++17` · `x86-64 ASM` | <a href="https://github.com/VipulSharma143/System-Info/releases"><img src="https://img.shields.io/github/v/release/VipulSharma143/System-Info?style=flat-square&label=&color=10B981" alt="System Info Release" /></a> | [Repo](https://github.com/VipulSharma143/System-Info) · [Releases](https://github.com/VipulSharma143/System-Info/releases) |
 | **[Avora (`Trackify`)](https://github.com/VipulSharma143/Trackify)** | Offline-First Finance &amp; Life OS | `React Native` · `TypeScript` · `ASP.NET Core` · `MongoDB` | <a href="https://github.com/VipulSharma143/Trackify/releases"><img src="https://img.shields.io/github/v/release/VipulSharma143/Trackify?style=flat-square&label=&color=10B981" alt="Trackify Release" /></a> | [Repo](https://github.com/VipulSharma143/Trackify) · [Releases](https://github.com/VipulSharma143/Trackify/releases) |
 | **[SORTED &amp; FunkShot](https://github.com/VipulSharma143/Game-Engine)** | Raycasting Engine &amp; Retro FPS | `C++20` · `x86-64 ASM` · `SDL3` · `CMake` | <a href="https://github.com/VipulSharma143/Game-Engine/releases"><img src="https://img.shields.io/github/v/release/VipulSharma143/Game-Engine?style=flat-square&label=&color=10B981" alt="Game-Engine Release" /></a> | [Repo](https://github.com/VipulSharma143/Game-Engine) · [Releases](https://github.com/VipulSharma143/Game-Engine/releases) |
+| **[Funtime (`FunTime`)](https://github.com/VipulSharma143/FunTime)** | Pure-Rust CD Arcade Emulator | `Rust` · `WebAssembly` · `TypeScript` · `24-bit Terminal` | <a href="https://github.com/VipulSharma143/FunTime/releases"><img src="https://img.shields.io/github/v/release/VipulSharma143/FunTime?style=flat-square&label=&color=10B981" alt="FunTime Release" /></a> | [Repo](https://github.com/VipulSharma143/FunTime) · [Releases](https://github.com/VipulSharma143/FunTime/releases) |
 
 ---
 
@@ -170,6 +171,41 @@
 
 </details>
 
+---
+
+### 4. [Funtime (`FunTime`)](https://github.com/VipulSharma143/FunTime) — Pure-Rust Multi-Game CD Arcade Emulator
+
+<p>
+  <a href="https://github.com/VipulSharma143/FunTime/releases">
+    <img src="https://img.shields.io/github/v/release/VipulSharma143/FunTime?style=flat-square&label=Release&color=10B981" alt="FunTime Release" />
+  </a>
+  <img src="https://img.shields.io/badge/Platforms-Win_%C2%B7_macOS_%C2%B7_Linux_%C2%B7_Android_%C2%B7_Web-18181B?style=flat-square" alt="Cross-Platform Targets" />
+  <img src="https://img.shields.io/badge/Renderer-480%C3%97270_Software_Rasterizer-3B82F6?style=flat-square" alt="480x270 Software Rasterizer" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+</p>
+
+> Pure-Rust retro **Multi-Game CD Arcade Emulator** built around a custom `480×270` software rasterizer, procedural FM/chiptune audio synthesizer, spinning CD launcher deck, and pluggable game discs.
+
+| Component | Engineering Implementation |
+| :--- | :--- |
+| **Software Rasterizer &amp; Audio** | Custom `480×270` pixel rasterizer with bloom, dynamic weather/sky cycles, water reflections, and a procedural FM/chiptune synthesizer running across desktop, Android, WASM, and 24-bit RGB terminal mode |
+| **CD Deck &amp; Playable Discs** | Interactive spinning CD launcher hot-swapping **Sector Raid** (8-way run-and-gun platformer with boss encounters) and **Astro Viper** (arcade galactic wave shooter) |
+| **Zero-Dependency Delivery** | One-command install scripts, SHA-256 verified self-updating `funtime` CLI (`funtime update` / `--terminal` / `--web`), persistent save data, and CI builds for `.exe`, `.dmg`, `AppImage`, `.deb`, `.apk`, and `wasm32` |
+
+<details>
+<summary><strong>Runtime Targets &amp; Verification Pipeline</strong></summary>
+
+<br />
+
+| Target / Subsystem | Details |
+| :--- | :--- |
+| **Desktop &amp; Mobile Packages** | Windows (`Setup.exe` + Portable ZIP), macOS Apple Silicon &amp; Intel (`.dmg` + `.tar.gz`), Linux (`AppImage` + `.deb`), Android (`.apk` with customizable touch HUD), and Web (`wasm32` bundle) |
+| **CLI &amp; Integrity** | Permanent `funtime` command supporting in-place SHA-256 verified updates (`SHA256SUMS` + `manifest.json`) while preserving user saves (`save.json`) across upgrades |
+
+</details>
+
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
@@ -182,6 +218,7 @@
     <td>
       <img src="https://img.shields.io/badge/C%2B%2B17%2F20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
       <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
       <img src="https://img.shields.io/badge/Tauri_2-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri 2" />
       <img src="https://img.shields.io/badge/x86--64_NASM-18181B?style=flat-square" alt="x86-64 NASM" />
       <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
@@ -241,7 +278,7 @@
 | **01 · Systems, Native &amp; SIMD** | Cross-platform native modules with `extern "C"` / P/Invoke boundaries, runtime `CPUID` dispatch (`AVX2` / `SSE2`), and direct Windows (`WMI`/`IOCTL`/`DXGI`) &amp; Linux (`/proc`/`/sys`/`DRM`) interfaces | `C++17/20` · `x86-64 NASM` · `Rust` · `CMake` |
 | **02 · Enterprise APIs &amp; Data** | Modular CRM, ERP, and telemetry REST services with relational &amp; document modeling, indexing, RBAC, token verification, and audit logging | `.NET 10` · `ASP.NET Core` · `Node.js` · `SQL Server` · `PostgreSQL` · `MongoDB` |
 | **03 · Cross-Platform Client Apps** | Responsive web dashboards, supervised native desktop shells, and offline-first mobile apps with atomic persistence, biometric locks, and OTA updates | `React 19` · `React Native` · `Angular` · `TypeScript` · `Tauri 2` |
-| **04 · Testing &amp; Release CI/CD** | Multi-layer verification (`CTest`, `Cargo test`, `Jest`, C# suites) gating automated cross-platform installers for Windows, Linux, and Android | `GitHub Actions` · `Docker` · `NSIS` · `Inno Setup` · `AppImage` · `.deb` |
+| **04 · Testing &amp; Release CI/CD** | Multi-layer verification (`CTest`, `Cargo test`, `Jest`, C# suites) gating automated cross-platform installers for Windows, macOS, Linux, Android, and Web (`WASM`) | `GitHub Actions` · `Docker` · `NSIS` · `Inno Setup` · `DMG` · `AppImage` · `.deb` |
 
 <details>
 <summary><strong>Full-Stack Engineering Spectrum (Bare Metal → Client UI)</strong></summary>
@@ -253,8 +290,8 @@ flowchart LR
     HW["Hardware & OS<br/>WMI · IOCTL · DXGI · sysfs"] --> ASM["Native & SIMD<br/>C++17/20 · x86-64 NASM · Rust"]
     ASM --> API["Service & Domain Layer<br/>.NET 10 · ASP.NET Core · Node.js"]
     API --> DATA["Storage & Persistence<br/>SQL Server · PostgreSQL · MongoDB · JSONL"]
-    API --> UI["Client Surfaces<br/>React 19 · React Native · Angular · Tauri 2 · SDL3"]
-    UI --> CI["Automated Delivery<br/>GitHub Actions · NSIS · Inno · AppImage · .deb · APK"]
+    API --> UI["Client Surfaces<br/>React 19 · React Native · Angular · Tauri 2 · SDL3 · WASM"]
+    UI --> CI["Automated Delivery<br/>GitHub Actions · NSIS · Inno · DMG · AppImage · .deb · APK"]
 ```
 
 </details>
